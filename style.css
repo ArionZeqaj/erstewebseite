@@ -1,0 +1,118 @@
+body, html {
+    background-color: #05355d;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+    color: lightblue;
+}
+.container {
+    display: flex;
+    flex-wrap: wrap;
+    height: 100vh;
+}
+.section {
+    flex: 1;
+    padding: 20px;
+}
+
+.header-image {
+    border: 3px solid gold;
+    max-width: 100%;
+    height: auto;
+    align-self: flex-start; /* Bild oben links ausrichten */
+}
+
+.button-container {
+    display: flex;
+    flex-direction: column; /* Knöpfe untereinander anordnen */
+    margin-top: 20px;
+    width: 75%;
+    height: 120%;
+}
+
+
+.button {
+    border: 3px solid gold;
+    margin-top: 2%;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    color: #fff;
+    background-color: #1d5698;
+    margin-bottom: 15px;
+    text-align: center;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #000;
+    color: #fff;
+}
+
+.subsection-punkt-4,
+.subsection-punkt-5 {
+    margin-top: 20px;
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.full-height {
+    flex: 1;
+    overflow: auto;
+}
+
+.contact-image img {
+    max-width: 100%;
+    height: auto;
+    align-self: flex-start;
+}
+
+.contact-info {
+    margin-top: 20px;
+}
+
+h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+.site-2-section {
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.group-left {
+    width: 30%;
+    padding: 20px;
+}
+.group-right {
+    width: 60%;
+    padding: 20px;
+}
+
+.image-with-description {
+    display: flex;
+    flex-direction: row;
+    margin-bottom: 20px;
+}
+
+.image-with-description img {
+    border: 3px solid gold;
+    max-width: 35%;
+    height: auto;
+}
+
+.description-left {
+    text-align: left;
+}
+
+.description-right {
+    text-align: right;
+}
